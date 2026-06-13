@@ -111,15 +111,15 @@ function Footer() {
         </p>
         <div className="footer-dev">
           <span className="footer-dev-text">Designed &amp; Developed by</span>
-          <span className="footer-dev-name">Your Name</span>
+          <span className="footer-dev-name">Alao Breakthrough</span>
           <span className="footer-dev-sep">·</span>
-          <span className="footer-dev-role">Your Title</span>
+          <span className="footer-dev-role">Web Developer</span>
           <span className="footer-dev-sep">·</span>
-          <a href="#" className="footer-dev-link" target="_blank" rel="noopener noreferrer">
+          <a href="https://my-portfolio-beehay-devs-projects.vercel.app/" className="footer-dev-link" target="_blank" rel="noopener noreferrer">
             Portfolio
           </a>
           <span className="footer-dev-sep">·</span>
-          <a href="#" className="footer-dev-link" target="_blank" rel="noopener noreferrer">
+          <a href="https://github.com/Beehay-dev" className="footer-dev-link" target="_blank" rel="noopener noreferrer">
             <FontAwesomeIcon icon={faGithub} /> GitHub
           </a>
         </div>
