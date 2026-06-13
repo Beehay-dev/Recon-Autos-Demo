@@ -1,0 +1,271 @@
+.services {
+  background: var(--black);
+  padding: 100px 7%;
+}
+
+/* Header */
+.services-header {
+  margin-bottom: 64px;
+}
+
+.section-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.eyebrow-line {
+  display: block;
+  width: 36px;
+  height: 2px;
+  background: var(--red);
+  flex-shrink: 0;
+}
+
+.eyebrow-text {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--red);
+}
+
+.services-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(2.8rem, 5vw, 4.5rem);
+  letter-spacing: 0.03em;
+  color: var(--white);
+  margin-bottom: 16px;
+  line-height: 1;
+}
+
+.services-title--red {
+  color: var(--red);
+}
+
+.services-sub {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  color: var(--muted);
+  line-height: 1.7;
+  max-width: 480px;
+  font-weight: 300;
+}
+
+/* Body */
+.services-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+  border: 1px solid var(--border);
+}
+
+/* Left List */
+.services-list {
+  list-style: none;
+  border-right: 1px solid var(--border);
+}
+
+.services-list-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 24px 32px;
+  border-bottom: 1px solid var(--border);
+  cursor: pointer;
+  transition: background 0.2s;
+  position: relative;
+}
+
+.services-list-item:last-child {
+  border-bottom: none;
+}
+
+.services-list-item:hover {
+  background: var(--card-bg);
+}
+
+.services-list-item.active {
+  background: var(--card-bg);
+  border-left: 2px solid var(--red);
+}
+
+.list-num {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 0.95rem;
+  color: var(--red);
+  letter-spacing: 0.1em;
+  min-width: 28px;
+}
+
+.list-name {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--white);
+  flex: 1;
+}
+
+.list-arrow {
+  color: var(--muted);
+  font-size: 0.75rem;
+  transition: color 0.2s, transform 0.2s;
+}
+
+.services-list-item.active .list-arrow {
+  color: var(--red);
+  transform: translateX(4px);
+}
+
+/* Right Detail */
+.services-detail {
+  padding: 52px 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  animation: fadeSlide 0.35s ease forwards;
+}
+
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateX(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.detail-icon-wrap {
+  width: 56px;
+  height: 56px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 28px;
+  background: var(--card-bg);
+}
+
+.detail-icon {
+  font-size: 1.4rem;
+  color: var(--red);
+}
+
+detail-num {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.2em;
+  color: var(--red);
+  margin-bottom: 8px;
+}
+
+.detail-name {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  letter-spacing: 0.03em;
+  color: var(--white);
+  margin-bottom: 8px;
+  line-height: 1;
+}
+
+.detail-tagline {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  margin-bottom: 20px;
+}
+
+detail-desc {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  color: var(--muted);
+  line-height: 1.8;
+  font-weight: 300;
+  margin-bottom: 36px;
+  max-width: 460px;
+}
+
+.detail-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--red);
+  text-decoration: none;
+  transition: gap 0.2s;
+}
+
+.detail-cta:hover {
+  gap: 16px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .services {
+    padding: 80px 5%;
+  }
+
+  .services-body {
+    grid-template-columns: 1fr;
+  }
+
+  .services-list {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .services-list-item {
+    padding: 18px 20px;
+    gap: 14px;
+  }
+
+  .services-detail {
+    padding: 32px 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .services {
+    padding: 64px 4%;
+  }
+
+  .services-header {
+    margin-bottom: 44px;
+  }
+
+  .services-sub {
+    font-size: 0.9rem;
+  }
+
+  .services-list-item {
+    padding: 16px 14px;
+  }
+
+  .list-name {
+    font-size: 1rem;
+  }
+
+  .services-detail {
+    padding: 26px 14px;
+  }
+
+  .detail-desc {
+    margin-bottom: 26px;
+    line-height: 1.7;
+  }
+}
+

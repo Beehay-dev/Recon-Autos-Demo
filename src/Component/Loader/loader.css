@@ -1,0 +1,69 @@
+/* ── OVERLAY ── */
+.loader {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: #0a0a0a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.5s ease, visibility 0.5s ease;
+  opacity: 1;
+  visibility: visible;
+}
+
+.loader--fade {
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* ── CONTENT ── */
+.loader__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  animation: loader-enter 0.7s ease forwards;
+}
+
+@keyframes loader-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ── LOGO ── */
+.loader__logo {
+  height: 100px;
+  width: auto;
+  display: block;
+}
+
+/* ── RED LOADER BAR ── */
+.loader__bar {
+  width: 160px;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.loader__bar-fill {
+  height: 100%;
+  width: 0%;
+  background: #cc1f1f;
+  border-radius: 2px;
+  animation: loader-progress 1.8s ease forwards;
+}
+
+@keyframes loader-progress {
+  0%   { width: 0%;   }
+  60%  { width: 75%;  }
+  85%  { width: 92%;  }
+  100% { width: 100%; }
+}
