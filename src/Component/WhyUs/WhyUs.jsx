@@ -8,7 +8,7 @@ import {
   faStar,
   faUsers,
 } from '@fortawesome/free-solid-svg-icons'
-import './whyus.css'
+import './whyUs.css'
 
 const stats = [
   { value: '500+', label: 'Cars Sold' },
