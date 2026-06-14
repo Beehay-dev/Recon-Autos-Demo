@@ -23,12 +23,12 @@ function Hero() {
 
         {/* Headline */}
         <h1 className="hero-title">
-          Drive With <span className="hero-title--red">Confidence.</span>
+          Reconnaissance <span className="hero-title--red">Autos.</span>
         </h1>
 
         {/* Sub-headline */}
         <p className="hero-subtitle">
-          Nigeria's Premier Automotive Experience
+          Drive The Difference.
         </p>
 
         {/* Body */}
@@ -60,12 +60,6 @@ function Hero() {
           <a href="#contact" className="btn-outline">Talk to an Advisor</a>
         </div>
 
-      </div>
-
-      {/* Scroll Indicator */}
-      <div className="hero-scroll">
-        <div className="scroll-line" />
-        <span>Scroll</span>
       </div>
 
     </section>
